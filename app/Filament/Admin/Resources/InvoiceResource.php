@@ -196,7 +196,7 @@ class InvoiceResource extends Resource
             Forms\Components\DatePicker::make('paid_at')
                 ->label('To‘lov sanasi')
                 ->required()
-                ->maxDate(now(BillingCalculator::timezone())->toDateString())
+                ->maxDate(now(BillingCalculator::timezone())->endOfDay())
                 ->native(false),
             Forms\Components\Textarea::make('note')->label('Izoh')->rows(2)->maxLength(500),
         ];
@@ -240,7 +240,7 @@ class InvoiceResource extends Resource
             Forms\Components\DatePicker::make('paid_at')
                 ->label('To‘lov sanasi')
                 ->required()
-                ->maxDate(now(BillingCalculator::timezone())->toDateString())
+                ->maxDate(now(BillingCalculator::timezone())->endOfDay())
                 ->native(false),
         ];
     }
