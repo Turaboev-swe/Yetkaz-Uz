@@ -1,0 +1,188 @@
+<?php
+
+return [
+
+    /*
+    |--------------------------------------------------------------------------
+    | Tekshiruv (validation) xabarlari — o'zbekcha (lotin)
+    |--------------------------------------------------------------------------
+    |
+    | Laravel'ning standart `validation` kalitlari to'liq tarjimasi. Filament ham xatolarni
+    | shu kalitlar orqali chiqaradi. Matnda apostrof bor satrlar qo'sh tirnoqda yoziladi.
+    |
+    */
+
+    'accepted' => ":attribute maydoni qabul qilinishi kerak.",
+    'accepted_if' => ":other maydoni :value bo'lganda :attribute maydoni qabul qilinishi kerak.",
+    'active_url' => ":attribute maydoni to'g'ri URL bo'lishi kerak.",
+    'after' => ":attribute maydoni :date dan keyingi sana bo'lishi kerak.",
+    'after_or_equal' => ":attribute maydoni :date dan keyingi yoki unga teng sana bo'lishi kerak.",
+    'alpha' => ":attribute maydoni faqat harflardan iborat bo'lishi kerak.",
+    'alpha_dash' => ":attribute maydoni faqat harflar, raqamlar, tire va pastki chiziqdan iborat bo'lishi kerak.",
+    'alpha_num' => ":attribute maydoni faqat harflar va raqamlardan iborat bo'lishi kerak.",
+    'any_of' => ":attribute maydoni noto'g'ri.",
+    'array' => ":attribute maydoni massiv bo'lishi kerak.",
+    'ascii' => ":attribute maydoni faqat bir baytli harf-raqam va belgilardan iborat bo'lishi kerak.",
+    'before' => ":attribute maydoni :date dan oldingi sana bo'lishi kerak.",
+    'before_or_equal' => ":attribute maydoni :date dan oldingi yoki unga teng sana bo'lishi kerak.",
+    'between' => [
+        'array' => ":attribute maydonida :min dan :max tagacha element bo'lishi kerak.",
+        'file' => ":attribute maydoni :min dan :max kilobaytgacha bo'lishi kerak.",
+        'numeric' => ":attribute maydoni :min dan :max gacha bo'lishi kerak.",
+        'string' => ":attribute maydoni :min dan :max tagacha belgidan iborat bo'lishi kerak.",
+    ],
+    'boolean' => ":attribute maydoni \"ha\" yoki \"yo'q\" bo'lishi kerak.",
+    'can' => ":attribute maydonida ruxsat etilmagan qiymat bor.",
+    'confirmed' => ":attribute maydoni tasdiqlanishi mos kelmayapti.",
+    'contains' => ":attribute maydonida kerakli qiymat yo'q.",
+    'current_password' => "Parol noto'g'ri.",
+    'date' => ":attribute maydoni to'g'ri sana bo'lishi kerak.",
+    'date_equals' => ":attribute maydoni :date ga teng sana bo'lishi kerak.",
+    'date_format' => ":attribute maydoni :format formatiga mos kelishi kerak.",
+    'decimal' => ":attribute maydonida :decimal ta kasr raqami bo'lishi kerak.",
+    'declined' => ":attribute maydoni rad etilishi kerak.",
+    'declined_if' => ":other maydoni :value bo'lganda :attribute maydoni rad etilishi kerak.",
+    'different' => ":attribute va :other maydonlari bir-biridan farq qilishi kerak.",
+    'digits' => ":attribute maydoni :digits xonali raqam bo'lishi kerak.",
+    'digits_between' => ":attribute maydoni :min dan :max xonagacha bo'lishi kerak.",
+    'dimensions' => ":attribute maydonidagi rasm o'lchamlari noto'g'ri.",
+    'distinct' => ":attribute maydonida takrorlanuvchi qiymat bor.",
+    'doesnt_contain' => ":attribute maydoni quyidagilardan birortasini o'z ichiga olmasligi kerak: :values.",
+    'doesnt_end_with' => ":attribute maydoni quyidagilardan biri bilan tugamasligi kerak: :values.",
+    'doesnt_start_with' => ":attribute maydoni quyidagilardan biri bilan boshlanmasligi kerak: :values.",
+    'email' => ":attribute maydoni to'g'ri elektron pochta manzili bo'lishi kerak.",
+    'encoding' => ":attribute maydoni :encoding kodirovkasida bo'lishi kerak.",
+    'ends_with' => ":attribute maydoni quyidagilardan biri bilan tugashi kerak: :values.",
+    'enum' => "Tanlangan :attribute noto'g'ri.",
+    'exists' => "Tanlangan :attribute noto'g'ri.",
+    'extensions' => ":attribute maydoni quyidagi kengaytmalardan biriga ega bo'lishi kerak: :values.",
+    'file' => ":attribute maydoni fayl bo'lishi kerak.",
+    'filled' => ":attribute maydoni to'ldirilgan bo'lishi kerak.",
+    'gt' => [
+        'array' => ":attribute maydonida :value tadan ko'p element bo'lishi kerak.",
+        'file' => ":attribute maydoni :value kilobaytdan katta bo'lishi kerak.",
+        'numeric' => ":attribute maydoni :value dan katta bo'lishi kerak.",
+        'string' => ":attribute maydoni :value ta belgidan ko'p bo'lishi kerak.",
+    ],
+    'gte' => [
+        'array' => ":attribute maydonida kamida :value ta element bo'lishi kerak.",
+        'file' => ":attribute maydoni :value kilobaytdan katta yoki unga teng bo'lishi kerak.",
+        'numeric' => ":attribute maydoni :value dan katta yoki unga teng bo'lishi kerak.",
+        'string' => ":attribute maydoni kamida :value ta belgidan iborat bo'lishi kerak.",
+    ],
+    'hex_color' => ":attribute maydoni to'g'ri o'n oltilik (HEX) rang bo'lishi kerak.",
+    'image' => ":attribute maydoni rasm bo'lishi kerak.",
+    'in' => "Tanlangan :attribute noto'g'ri.",
+    'in_array' => ":attribute maydoni :other ichida mavjud bo'lishi kerak.",
+    'in_array_keys' => ":attribute maydonida quyidagi kalitlardan kamida bittasi bo'lishi kerak: :values.",
+    'integer' => ":attribute maydoni butun son bo'lishi kerak.",
+    'ip' => ":attribute maydoni to'g'ri IP manzil bo'lishi kerak.",
+    'ipv4' => ":attribute maydoni to'g'ri IPv4 manzil bo'lishi kerak.",
+    'ipv6' => ":attribute maydoni to'g'ri IPv6 manzil bo'lishi kerak.",
+    'json' => ":attribute maydoni to'g'ri JSON satr bo'lishi kerak.",
+    'list' => ":attribute maydoni ro'yxat bo'lishi kerak.",
+    'lowercase' => ":attribute maydoni kichik harflarda bo'lishi kerak.",
+    'lt' => [
+        'array' => ":attribute maydonida :value tadan kam element bo'lishi kerak.",
+        'file' => ":attribute maydoni :value kilobaytdan kichik bo'lishi kerak.",
+        'numeric' => ":attribute maydoni :value dan kichik bo'lishi kerak.",
+        'string' => ":attribute maydoni :value ta belgidan kam bo'lishi kerak.",
+    ],
+    'lte' => [
+        'array' => ":attribute maydonida :value tadan ko'p element bo'lmasligi kerak.",
+        'file' => ":attribute maydoni :value kilobaytdan kichik yoki unga teng bo'lishi kerak.",
+        'numeric' => ":attribute maydoni :value dan kichik yoki unga teng bo'lishi kerak.",
+        'string' => ":attribute maydoni :value ta belgidan ko'p bo'lmasligi kerak.",
+    ],
+    'mac_address' => ":attribute maydoni to'g'ri MAC manzil bo'lishi kerak.",
+    'max' => [
+        'array' => ":attribute maydonida :max tadan ko'p element bo'lmasligi kerak.",
+        'file' => ":attribute maydoni :max kilobaytdan katta bo'lmasligi kerak.",
+        'numeric' => ":attribute maydoni :max dan katta bo'lmasligi kerak.",
+        'string' => ":attribute maydoni :max ta belgidan ko'p bo'lmasligi kerak.",
+    ],
+    'max_digits' => ":attribute maydonida :max tadan ko'p raqam bo'lmasligi kerak.",
+    'mimes' => ":attribute maydoni quyidagi turdagi fayl bo'lishi kerak: :values.",
+    'mimetypes' => ":attribute maydoni quyidagi turdagi fayl bo'lishi kerak: :values.",
+    'min' => [
+        'array' => ":attribute maydonida kamida :min ta element bo'lishi kerak.",
+        'file' => ":attribute maydoni kamida :min kilobayt bo'lishi kerak.",
+        'numeric' => ":attribute maydoni kamida :min bo'lishi kerak.",
+        'string' => ":attribute maydoni kamida :min ta belgidan iborat bo'lishi kerak.",
+    ],
+    'min_digits' => ":attribute maydonida kamida :min ta raqam bo'lishi kerak.",
+    'missing' => ":attribute maydoni bo'lmasligi kerak.",
+    'missing_if' => ":other maydoni :value bo'lganda :attribute maydoni bo'lmasligi kerak.",
+    'missing_unless' => ":other maydoni :value bo'lmasa, :attribute maydoni bo'lmasligi kerak.",
+    'missing_with' => ":values mavjud bo'lganda :attribute maydoni bo'lmasligi kerak.",
+    'missing_with_all' => ":values barchasi mavjud bo'lganda :attribute maydoni bo'lmasligi kerak.",
+    'multiple_of' => ":attribute maydoni :value ga karrali bo'lishi kerak.",
+    'not_in' => "Tanlangan :attribute noto'g'ri.",
+    'not_regex' => ":attribute maydonining formati noto'g'ri.",
+    'numeric' => ":attribute maydoni son bo'lishi kerak.",
+    'password' => [
+        'letters' => ":attribute maydonida kamida bitta harf bo'lishi kerak.",
+        'mixed' => ":attribute maydonida kamida bitta bosh va bitta kichik harf bo'lishi kerak.",
+        'numbers' => ":attribute maydonida kamida bitta raqam bo'lishi kerak.",
+        'symbols' => ":attribute maydonida kamida bitta belgi bo'lishi kerak.",
+        'uncompromised' => "Kiritilgan :attribute ma'lumotlar sizib chiqishida uchragan. Boshqa :attribute tanlang.",
+    ],
+    'present' => ":attribute maydoni mavjud bo'lishi kerak.",
+    'present_if' => ":other maydoni :value bo'lganda :attribute maydoni mavjud bo'lishi kerak.",
+    'present_unless' => ":other maydoni :value bo'lmasa, :attribute maydoni mavjud bo'lishi kerak.",
+    'present_with' => ":values mavjud bo'lganda :attribute maydoni mavjud bo'lishi kerak.",
+    'present_with_all' => ":values barchasi mavjud bo'lganda :attribute maydoni mavjud bo'lishi kerak.",
+    'prohibited' => ":attribute maydoniga ruxsat berilmagan.",
+    'prohibited_if' => ":other maydoni :value bo'lganda :attribute maydoniga ruxsat berilmagan.",
+    'prohibited_if_accepted' => ":other maydoni qabul qilinganda :attribute maydoniga ruxsat berilmagan.",
+    'prohibited_if_declined' => ":other maydoni rad etilganda :attribute maydoniga ruxsat berilmagan.",
+    'prohibited_unless' => ":other maydoni :values ichida bo'lmasa, :attribute maydoniga ruxsat berilmagan.",
+    'prohibits' => ":attribute maydoni :other maydonining mavjud bo'lishiga yo'l qo'ymaydi.",
+    'regex' => ":attribute maydonining formati noto'g'ri.",
+    'required' => ":attribute maydoni majburiy.",
+    'required_array_keys' => ":attribute maydonida quyidagi yozuvlar bo'lishi kerak: :values.",
+    'required_if' => ":other maydoni :value bo'lganda :attribute maydoni majburiy.",
+    'required_if_accepted' => ":other maydoni qabul qilinganda :attribute maydoni majburiy.",
+    'required_if_declined' => ":other maydoni rad etilganda :attribute maydoni majburiy.",
+    'required_unless' => ":other maydoni :values ichida bo'lmasa, :attribute maydoni majburiy.",
+    'required_with' => ":values mavjud bo'lganda :attribute maydoni majburiy.",
+    'required_with_all' => ":values barchasi mavjud bo'lganda :attribute maydoni majburiy.",
+    'required_without' => ":values mavjud bo'lmaganda :attribute maydoni majburiy.",
+    'required_without_all' => ":values dan birortasi ham mavjud bo'lmaganda :attribute maydoni majburiy.",
+    'same' => ":attribute maydoni :other bilan bir xil bo'lishi kerak.",
+    'size' => [
+        'array' => ":attribute maydonida :size ta element bo'lishi kerak.",
+        'file' => ":attribute maydoni :size kilobayt bo'lishi kerak.",
+        'numeric' => ":attribute maydoni :size bo'lishi kerak.",
+        'string' => ":attribute maydoni :size ta belgidan iborat bo'lishi kerak.",
+    ],
+    'starts_with' => ":attribute maydoni quyidagilardan biri bilan boshlanishi kerak: :values.",
+    'string' => ":attribute maydoni matn bo'lishi kerak.",
+    'timezone' => ":attribute maydoni to'g'ri vaqt mintaqasi bo'lishi kerak.",
+    'unique' => ":attribute allaqachon band.",
+    'uploaded' => ":attribute yuklanmadi.",
+    'uppercase' => ":attribute maydoni bosh harflarda bo'lishi kerak.",
+    'url' => ":attribute maydoni to'g'ri URL bo'lishi kerak.",
+    'ulid' => ":attribute maydoni to'g'ri ULID bo'lishi kerak.",
+    'uuid' => ":attribute maydoni to'g'ri UUID bo'lishi kerak.",
+
+    /*
+    |--------------------------------------------------------------------------
+    | Maxsus xabarlar va maydon nomlari
+    |--------------------------------------------------------------------------
+    */
+
+    'custom' => [
+        'attribute-name' => [
+            'rule-name' => 'custom-message',
+        ],
+    ],
+
+    'attributes' => [
+        'paid_at' => "To'lov sanasi",
+        'amount' => "Summa",
+        'method' => "Usul",
+        'note' => "Izoh",
+    ],
+
+];
